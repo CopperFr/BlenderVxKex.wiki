@@ -1,5 +1,5 @@
 {{sticky header}}
-{| class="wikitable sticky-header" style="font-size: 85%; text-align: center"
+{| class="wikitable sticky-header" style="font-size: 85%; width: 100%; text-align: center"
 |+ Compute capability, GPU semiconductors and Nvidia GPU board products
 |-
 ! Compute<br />capability<br />(version)
